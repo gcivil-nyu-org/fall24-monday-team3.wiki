@@ -3,5 +3,4 @@ High Level Design
 Forum- Vacancy posting 
 
 
-<img width="1141" alt="Edited Sequence Diagram" src="https://github.com/user-attachments/assets/d0d40f1f-bc11-4cb5-bbd9-a035512103ac">
-
+<img width="1081" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/db03e2d7-e2d9-4505-babe-1c938bfe7880">
