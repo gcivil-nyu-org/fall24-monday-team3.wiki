@@ -1,6 +1,7 @@
+
+![Screenshot 2024-10-07 at 17 42 03](https://github.com/user-attachments/assets/502e43a5-bff4-4c6b-9a80-63f1312caa81)
 High Level Design 
 
 Forum- Vacancy posting 
 
 
-<img width="1081" alt="Sequence Diagram" src="https://github.com/user-attachments/assets/db03e2d7-e2d9-4505-babe-1c938bfe7880">
