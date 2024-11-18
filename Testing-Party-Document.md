@@ -35,7 +35,7 @@ What should work:
 
 * Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
 
-
+* Users can view the apartment on Google Maps.
 
 What not to test:
 * Images not showing up in the rentals post.
