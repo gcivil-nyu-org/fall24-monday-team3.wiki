@@ -23,6 +23,8 @@ What should work:
 
 * Users will not be able to check out the forum, or use any functionalities without logging in.
 
+** Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
+
 * Users can make a post after logging in.
 
 * Users can see their profile details.
@@ -32,6 +34,7 @@ What should work:
 * Users can edit or delete a post only if they are the owner of a post.
 
 * Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
+
 
 
 What not to test:
