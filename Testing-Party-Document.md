@@ -1,21 +1,36 @@
 Link for the application: http://django-tutorial-test-before-deploy2.eba-n75bixnu.us-west-2.elasticbeanstalk.com/
 
 Testing Accounts:
+
 username, password
+
 prof_test, prof_pwd
+
 ta_test, tata_pwd
+
 test_user_1, user_1_pwd
+
 test_user_2, user_2_pwd
+
 test_user_3, user_3_pwd
+
 test_user_4, user_4_pwd
+
 test_user_5, user_5_pwd
 
+
 What should work:
+
 Users will not be able to check out the forum, or use any functionalities without logging in.
+
 Users can make a post after logging in.
+
 Users can see their profile details.
+
 Users can make comments to a post.
+
 Users can edit or delete a post only if they are the owner of a post.
+
 Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
 
 What not to test:
