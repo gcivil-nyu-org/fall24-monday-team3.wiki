@@ -27,11 +27,12 @@ What should work:
 
 * Users can see their profile details.
 
-* Users can make comments to a post.
+* Users can comment on a post and reply to any comments already present under the post. They can only delete their own comments.
 
 * Users can edit or delete a post only if they are the owner of a post.
 
 * Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
+
 
 What not to test:
 * Images not showing up in the rentals post.
