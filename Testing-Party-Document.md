@@ -4,40 +4,40 @@ Testing Accounts:
 
 username, password
 
-prof_test, prof_pwd
+* prof_test, prof_pwd
 
-ta_test, tata_pwd
+* ta_test, tata_pwd
 
-test_user_1, user_1_pwd
+* test_user_1, user_1_pwd
 
-test_user_2, user_2_pwd
+* test_user_2, user_2_pwd
 
-test_user_3, user_3_pwd
+* test_user_3, user_3_pwd
 
-test_user_4, user_4_pwd
+* test_user_4, user_4_pwd
 
-test_user_5, user_5_pwd
+* test_user_5, user_5_pwd
 
 
 What should work:
 
-Users will not be able to check out the forum, or use any functionalities without logging in.
+* Users will not be able to check out the forum, or use any functionalities without logging in.
 
-Users can make a post after logging in.
+* Users can make a post after logging in.
 
-Users can see their profile details.
+* Users can see their profile details.
 
-Users can make comments to a post.
+* Users can make comments to a post.
 
-Users can edit or delete a post only if they are the owner of a post.
+* Users can edit or delete a post only if they are the owner of a post.
 
-Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
+* Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
 
 What not to test:
-Images not showing up in the rentals post.
+* Images not showing up in the rentals post.
 
-Being able to see the Google API in the javascript file on the browser
+* Being able to see the Google API in the javascript file on the browser
 
-Not being able to see the map present in the property posting with title "1". It is for the reference and it was created before the location for this posting is stored in the database
+* Not being able to see the map present in the property posting with title "1". It is for the reference and it was created before the location for this posting is stored in the database
 
-Chatbot is not working through the buttons in the UI. We are currently working on it such that there will be a simple button which leads to the chatbot page. If you try querying from the home-page, it will redirect to the chatbot page and just pass the question, but you can't get the response for the question you tried asking from the UI.
+* Chatbot is not working through the buttons in the UI. We are currently working on it such that there will be a simple button which leads to the chatbot page. If you try querying from the home-page, it will redirect to the chatbot page and just pass the question, but you can't get the response for the question you tried asking from the UI.
