@@ -23,19 +23,35 @@ What should work:
 
 * Users will not be able to check out the forum, or use any functionalities without logging in.
 
-** Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
+* User can login into the website using the username and password provided to them.
 
 * Users can make a post after logging in.
 
 * Users can see their profile details.
 
-* Users can comment on a post and reply to any comments already present under the post. They can only delete their own comments.
+### Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
+
+* Users can post an apartment listing by clicking on 'Post An apartment' on top right corner of the page.
+
+* Users can select what kind of listing they want( full or partial apartment) and add other details. 
+
+* Users can add one image(less than 1 Mb size) and submit the listing. It will show up on the apartment listings page.
 
 * Users can edit or delete a post only if they are the owner of a post.
 
+* Users can view specific apartment details by clicking on 'View details' under individual post.
+
+* Users can view additional details about the apartment. 
+
+* Users can comment on a post and reply to any comments already present under the post. They can only delete their own comments.
+
 * Users can rate a post and can only rate a post once. They can also clear the rating after they rated a post. The average rating for a post will be reflected.
 
-* Users can view the apartment on Google Maps.
+* Users can add the listing to their favourites, which will show up on their profile pages. User can delete the listings added as favourites from their profile.
+
+* Users can go back to the home page to explore other functionalities.
+
+
 
 What not to test:
 * Images not showing up in the rentals post.
