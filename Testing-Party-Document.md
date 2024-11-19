@@ -83,6 +83,10 @@ username, password
 
 * Users can start a new discussion by clicking the 'Start a Discussion' button at the top right, then providing a topic, title, and content.
 
+# What not to test:
+
+* Sorting discussions by Latest, Top or Hot should not be tested.
+
 ## View Map
 
 * Users can see all the rental postings available on the website on google maps and explore the neighborhood.
