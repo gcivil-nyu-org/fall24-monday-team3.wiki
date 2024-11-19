@@ -19,7 +19,7 @@ username, password
 * test_user_5, user_5_pwd
 
 
-What should work:
+### What should work:
 
 * Users will not be able to check out the forum, or use any functionalities without logging in.
 
@@ -29,7 +29,9 @@ What should work:
 
 * Users can see their profile details.
 
-### Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
+## ### View Rentals
+
+* Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
 
 * Users can post an apartment listing by clicking on 'Post An apartment' on top right corner of the page.
 
@@ -51,10 +53,33 @@ What should work:
 
 * Users can go back to the home page to explore other functionalities.
 
+## Find Roommates
+
+* Users can click on the ‘Find Roommates’ button to navigate to the Roommate listings webpage.
+
+* Users can search people from the search bar based on hobbies and location.
+
+* Users can create a Roommate posting from 'Post a Roommate Search'.
+
+* Users can view additional details about the person. 
+
+* Users can comment on a post and reply to any comments already present under the post. They can only delete their own comments.
+
+* Users can add the listing to their favourites, which will show up on their profile pages. User can delete the listings added as favourites from their profile.
+
+## View Map
+
+* Users can see all the rental postings available on the website on google maps and explore the neighborhood.
+
+## Chat with AI
+
+* Users can select a specific borough and neighborhood and inquire about the area. Some prompts are provided on the top of the chatbox.
 
 
 What not to test:
 * Images not showing up in the rentals post.
+
+* Search bar not filtering based on Gender in Roommate listing
 
 * Being able to see the Google API in the javascript file on the browser
 
