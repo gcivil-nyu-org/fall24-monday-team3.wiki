@@ -99,7 +99,7 @@ username, password
 What not to test:
 * Images not available up in the apartment and roommate post.
 
-* Search bar not filtering based on Gender in Roommate listing
+* Search bar not filtering in Roommate listing
 
 * Being able to see the Google API in the javascript file on the browser
 
