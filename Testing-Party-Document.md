@@ -77,7 +77,7 @@ username, password
 
 
 What not to test:
-* Images not showing up in the rentals post.
+* Images not available up in the apartment and roommate post.
 
 * Search bar not filtering based on Gender in Roommate listing
 
