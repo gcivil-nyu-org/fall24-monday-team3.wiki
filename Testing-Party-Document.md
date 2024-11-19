@@ -29,7 +29,7 @@ username, password
 
 * Users can see their profile details.
 
-## ### View Rentals
+## View Rentals
 
 * Users can click on the ‘View Rentals’ button to navigate to the Apartment listings webpage.
 
@@ -66,6 +66,22 @@ username, password
 * Users can comment on a post and reply to any comments already present under the post. They can only delete their own comments.
 
 * Users can add the listing to their favourites, which will show up on their profile pages. User can delete the listings added as favourites from their profile.
+
+## Discussions
+
+* Users can click on the 'Discussions' button to navigate to the Discussions webpage.
+
+* Users can see a list of discussions posted by other users.
+
+* Users can click on different topics to filter the discussions by topic.
+
+* Users can search discussions by keyword using the search bar.
+
+* Users can click on any discussion to see more details.
+
+* Users can reply to discussions.
+
+* Users can start a new discussion by clicking the 'Start a Discussion' button at the top right, then providing a topic, title, and content.
 
 ## View Map
 
